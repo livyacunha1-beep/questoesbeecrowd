@@ -1,0 +1,5 @@
+nome = input()
+salarioFixo = float(input(''))
+vendasEfetuadas = float(input(''))
+novoSalario = salarioFixo + (vendasEfetuadas * 0.15)
+print(f'TOTAL = R$ {novoSalario:.2f}')
